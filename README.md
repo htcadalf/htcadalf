@@ -16,10 +16,10 @@ That’s one of the problems the book explores in working out two possible desig
   <a href="https://htcadalf.com/#plate/0/1"><img src="assets/two-routes-host-cells.png" width="460" alt="Two proposed routes between an AI and an engineered cell in tissue. On the left, a blood sample carries reports out and an injection carries instructions back. On the right, external coils communicate with an implanted relay connected to a patrolling cell by a living conduit."></a>
 </p>
 
-## Where to start
+## Chapters published to date
 
-- [Part 1 · Aging and disease](https://htcadalf.com/#chapter/1/0) asks why the body’s own repair systems fall short and what it would take to help them.
-- [Part 2 · The platform](https://htcadalf.com/#chapter/2/0) follows a report from a cell to the AI and an instruction back again, tracing both proposed routes.
+- [Part 1 · The problem of biological maintenance](https://htcadalf.com/#chapter/1/0) asks why the body’s own repair systems fall short and what it would take to help them.
+- [Part 2 · Engineering a body-computer interface](https://htcadalf.com/#chapter/2/0) follows a report from a cell to the AI and an instruction back again, tracing both proposed routes.
 - [Solution grading appendix](https://htcadalf.com/#grades) examines the evidence for each proposal and what remains to be tested.
 
 ## An invitation
